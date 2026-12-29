@@ -34,7 +34,7 @@ Open-source CircuitPython USB HID firmware, wiring guide, and visual manual for 
 | KY-040 Button | `SW` | `GP2` | Active-low (`Pull.UP`); also safe-boot trigger |
 | KY-040 Power | `+` | `3V3` | **Never connect to `5V`** (RP2040 GPIO is 3.3 V max) |
 | KY-040 Ground | `GND` | `GND` | Common ground |
-| Status LED | WS2812 | `GP16` (`board.NEOPIXEL`) | Onboard GRB LED routed through the periscope channel |
+| Status LED | WS2812 | `GP16` (`board.NEOPIXEL`) | Onboard RGB LED routed through the periscope channel |
 
 ---
 
