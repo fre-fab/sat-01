@@ -51,7 +51,7 @@
     <rect x="52" y="252" width="122" height="54" rx="8" fill="#232426" stroke="#4A4D52" stroke-width="1.2" />
     <circle cx="74" cy="279" r="9" fill="#FFE6C3" stroke="#E5E1D4" stroke-width="1.2" />
     <text x="92" y="275" class="mono" font-size="11.5" font-weight="700" fill="#E5E1D4">GP16 LED</text>
-    <text x="92" y="292" class="sans" font-size="11" fill="#A6A398">WS2812 (GRB)</text>
+    <text x="92" y="292" class="sans" font-size="11" fill="#A6A398">WS2812 (RGB)</text>
 
     <!-- Right-edge pin pads (top to bottom) -->
     <!-- 5V (UNUSED / CROSSED) -->
