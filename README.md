@@ -46,7 +46,7 @@ Open-source CircuitPython USB HID firmware, wiring guide, and visual manual for 
 | KY-040 Rotary Encoder | 1 | Standard breakout module with M7 panel nut & flat washer (D-shaft `Ø 6 mm`) |
 | M8 Fender Washers *(optional)* | 11 | `Ø 30 × 1.4 mm` steel (`5×` base + `6×` dial for weighted feel; prints work rattle-free with or without) |
 | Flat Silicone Feet *(optional)* | 6 | `Ø 10 × 2.5 mm` self-adhesive (auto-recessed `2.08 mm` pockets) |
-| PMMA End-Glow Fiber *(optional)* | 1 | `Ø 2.0 mm` short segment for the bottom halo channel |
+| Light Pipe *(optional)* | 1 | `~48 mm` piece of `Ø 2.0 mm` PMMA end-glow fiber (or clear `1.75 mm` PETG/PLA filament) |
 | USB-C Data Cable | 1 | Slim straight plug (`<= 11.5 × 6.0 mm`), supple braided/silicone `<= Ø 3.5 mm` cable |
 
 ---
@@ -76,6 +76,14 @@ Open-source CircuitPython USB HID firmware, wiring guide, and visual manual for 
 - **Pure USB HID (normal mode):** Disables Mass Storage (`CIRCUITPY`), CDC Serial (REPL), and MIDI; remounts `/` read-only (safe to unplug anytime without ejecting while `microcontroller.nvm` stays writable); exposes strictly `KEYBOARD` + `CONSUMER_CONTROL` (no Mouse HID).
 - **Device identity (`frefab_id.py`):** Sets ASCII USB descriptors (`manufacturer="FreFab"`, `product="FreFab SAT-01"`) in both normal and maintenance modes while preserving the board's native VID/PID (no VID/PID spoofing). The identity string is verified and coupled to the NVM layout signature (`0x55`).
 - **Diagnostics:** Release default is `DIAGNOSTIC_LED = False` so the LED remains completely dark when the host PC sleeps. If troubleshooting USB enumeration on a locked-down laptop, temporarily set `DIAGNOSTIC_LED = True` in `code.py` (`Dim Red` = waiting for USB host, `Dim Cyan` = USB OK / waiting for HID, `Warm White` = active).
+
+---
+
+## Custom Modes & Contributions
+
+Want to use `SAT-01` with a different workflow (e.g. photo/video editing, CAD, Figma, or spreadsheets) and don't code? Open an **Issue** on GitHub or leave a comment/DM on MakerWorld — I enjoy exploring new use cases and am happy to add helpful modes to the firmware.
+
+Developers are welcome to **fork** the repository and open a **Pull Request** (contributions follow the same `CC BY-NC-SA 4.0` license).
 
 ---
 
