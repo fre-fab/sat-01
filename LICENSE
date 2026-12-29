@@ -1,0 +1,25 @@
+Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+
+Copyright (c) 2026 FreFab (fre·fab)
+
+All original firmware source files (boot.py, code.py, safemode.py, frefab_id.py),
+documentation (README.md), and vector graphics (docs/*.svg) in this repository
+are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike
+4.0 International License.
+
+Full legal text:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Summary:
+- You may share and adapt the material for non-commercial purposes only.
+- You must give appropriate credit to FreFab (fre·fab), provide a link to the
+  license, and indicate if changes were made.
+- If you remix, transform, or build upon the material, you must distribute your
+  contributions under the same CC BY-NC-SA 4.0 license.
+
+Third-Party Notices:
+- Adafruit CircuitPython libraries (adafruit_hid, neopixel) and the CircuitPython
+  runtime are NOT included in this repository and remain licensed under the
+  MIT License by their respective authors.
+- Commercial licensing inquiries are welcome via direct message on MakerWorld
+  or GitHub (@fre-fab).
