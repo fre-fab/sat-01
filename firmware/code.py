@@ -173,7 +173,7 @@ def main():
     # 6. Status LED Helpers
     # =========================================================================
     pixel = neopixel.NeoPixel(
-        PIN_NEOPIXEL, 1, brightness=1.0, pixel_order=neopixel.GRB, auto_write=False
+        PIN_NEOPIXEL, 1, brightness=1.0, pixel_order=neopixel.RGB, auto_write=False
     )
 
     def set_led(r, g, b, level):
