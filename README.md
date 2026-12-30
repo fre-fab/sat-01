@@ -2,7 +2,7 @@
 
 Open-source CircuitPython USB HID firmware, wiring guide, and visual manual for the **FreFab Saturn `SAT-01`** rotary desk controller (Waveshare RP2040-Zero + KY-040 rotary encoder).
 
-> **3D Print Files (MakerWorld Exclusive):** The printable `.3mf` and `.stl` enclosure files for `SAT-01` are hosted exclusively on MakerWorld: **https://makerworld.com/en/@Fredpuccino**. This repository contains only the open-source firmware, wiring documentation, and reference graphics.
+> **3D Print Files (MakerWorld Exclusive):** The printable `.3mf` enclosure files for `SAT-01` are hosted exclusively on MakerWorld: **[SAT-01 on MakerWorld](https://makerworld.com/en/models/3974293-sat-01-minimalist-usb-c-rotary-knob-rp2040)**. This repository contains only the open-source firmware, wiring documentation, and reference graphics.
 
 ---
 
